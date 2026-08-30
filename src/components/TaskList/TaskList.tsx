@@ -36,7 +36,7 @@ export const TaskList: React.FC<TaskListProps> = ({
             />
 
             {filteredTasks.length === 0 ? (
-                <p>No tasks were found.</p>
+                <p className="text-slate-500 text-base font-medium p-12 bg-slate-50 rounded-xl border border-dashed border-slate-300">No tasks were found.</p>
             ) : (
                 filteredTasks.map((task) => (
                 <TaskItem 

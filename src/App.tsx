@@ -46,8 +46,8 @@ export const App: React.FC = () => {
   };
 
   return (
-    <div>
-      <h1>Task Manager</h1>
+    <div className="max-w-2xl mx-auto">
+      <h1 className="text-3xl font-bold text-center p-8">Task Manager</h1>
       <TaskList
         tasks={tasks}
         onStatusChange={handleStatusChange}
